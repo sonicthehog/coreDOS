@@ -1,4 +1,4 @@
-# CoreDOS v2.10 — 600 MB FAT16 edition
+# CoreDOS 
 
 This build keeps the CoreDOS BIOS boot sequence and grows its hard-disk image
 from 64 MiB to exactly 600,000,000 bytes (600 MB decimal). The VHD and raw IMG

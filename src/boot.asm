@@ -1,5 +1,5 @@
 ; CoreDOS BIOS boot sector
-; (c) frog
+; (c) sonicthehog
 ; All rights reserved.
 
 [BITS 16]
